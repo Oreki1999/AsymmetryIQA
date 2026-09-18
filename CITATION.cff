@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using these experiments; also acknowledge BasicSR and the relevant upstream models."
+title: "Assessment-Optimization Asymmetry in Perceptual Image Restoration"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Jiabei
+  - family-names: Wu
+    given-names: Siyu
+  - family-names: Wang
+    given-names: Qi
+  - family-names: Huo
+    given-names: Zongliang
+repository-code: "https://github.com/Oreki1999/AsymmetryIQA"
+license: MIT

@@ -1,0 +1,54 @@
+# Training data and outputs
+datasets/*
+!datasets/README.md
+experiments/
+results/
+tb_logger/
+wandb/
+tmp/
+torch_profile_log/
+*.log
+*.pth
+*.pt
+!weights/iqa/*.pt
+*.zip
+*.png
+*.jpeg
+*.jpg
+*.gif
+
+# Python and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+basicsr/version.py
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Tests and documentation
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.tox/
+.coverage*
+coverage.xml
+htmlcov/
+docs/api/
+docs/_build/
+.ipynb_checkpoints/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pt binary
+*.pth binary
+*.gz binary
+*.npz binary
+*.mdb binary

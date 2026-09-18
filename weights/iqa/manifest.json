@@ -1,0 +1,113 @@
+{
+  "format_version": 1,
+  "exported_at_utc": "2026-09-18T09:45:41.834762+00:00",
+  "contents": "Unmodified float32 alpha/beta tensors; backbone and optimizer states excluded.",
+  "files": [
+    {
+      "name": "vgg",
+      "file": "vgg.pt",
+      "source_filename": "kadid_dtd_base_DISTS_VGG_iter1200.pt",
+      "source_iter": 1200,
+      "source_bytes": 58944278,
+      "source_sha256": "867b4976c0f609cd64684f0ac65a29eb0551d78841967a212a3e224d1e60a53c",
+      "export_sha256": "66c7d326a09eaa4a4a6f0359216c881eed0355768ecc8fb9b78403962eda7c7f",
+      "tensor_sha256": {
+        "alpha": "6a53cefa4e43735a4cb650a6ae116e314790067507b442fb35e74077f96db27e",
+        "beta": "7585bfd48f0d64a713b6ab7a46eeb3e89b138ed753ecd083c84d158e25a9c0fc"
+      },
+      "shape": [
+        1,
+        1475,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 13272
+    },
+    {
+      "name": "resnet50",
+      "source_filename": "kadid_dtd_base_DISTS_ResNet_iter150.pt",
+      "source_iter": 150,
+      "source_bytes": 102700326,
+      "source_sha256": "acaf59ad817d58cabb4b6db3e87e76a03a5046e23306154fa100429684cda5ab",
+      "export_sha256": "19327360b9035a6acc88fc47f4b13098317aa6fddb55f954442104b4c7fcfb2a",
+      "tensor_sha256": {
+        "alpha": "c90d344e0233894511edc8ddf830a6b62409cc6e7fefd251b4afa8c3754efa74",
+        "beta": "cd5306408785948e8821bc53dc2797380c22e9621c2c340ad81656c3f31ff8af"
+      },
+      "shape": [
+        1,
+        3907,
+        1,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 32728,
+      "file": "resnet50.pt"
+    },
+    {
+      "name": "convnext",
+      "source_filename": "kadid_dtd_base_DISTS_ConvNeXT_iter50.pt",
+      "source_iter": 50,
+      "source_bytes": 350456016,
+      "source_sha256": "e32b6be28103ed930a804ad5c79ceb99f5dc9d40f66c06cc79c78a12b3b586ba",
+      "export_sha256": "f755fc6b3c9a8b8b4353064877296bd645a2f3fb7b79ab5719d36a3580ab862a",
+      "tensor_sha256": {
+        "alpha": "56b4bbc53c9b942254c684585cd8cac7dcf1b68cc7f43891d16315cb73ac62e1",
+        "beta": "89a5c410049553135cba1ed79d524cc73b4f23a3fd670a758ffee054911c2699"
+      },
+      "shape": [
+        1,
+        1923,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 16792,
+      "file": "convnext.pt"
+    },
+    {
+      "name": "clip_vit",
+      "source_filename": "kadid_dtd_base_DISTS_CLIP_ViT_iter50.pt",
+      "source_iter": 50,
+      "source_bytes": 353789710,
+      "source_sha256": "134a61319243196b254e1f3359e0803ccfcc2dfe19750b9b9035bb0fc52c71c5",
+      "export_sha256": "11c31b116262c5566c9d839e1fc40279f1882985223498dc63675947eb2f71cd",
+      "tensor_sha256": {
+        "alpha": "d7c0a8eb2d0e6098eb632bcbd0e2aba720805bc5072d3809b0ab24f7df7c7aad",
+        "beta": "10b6ce21895f1c20a2b3fc8cf7646e93a2af22e981decd9ea3a3d0f697147d1c"
+      },
+      "shape": [
+        1,
+        9219,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 75160,
+      "file": "clip_vit.pt"
+    },
+    {
+      "name": "swin",
+      "source_filename": "kadid_dtd_base_DISTS_SwinTransformer_iter50.pt",
+      "source_iter": 50,
+      "source_bytes": 347161408,
+      "source_sha256": "b16c59deb99a5e7fc2c3099fda4e0d26bdecccdfc02718092dcd72a0b6696ad3",
+      "export_sha256": "b744ac88e31f70b577929da357d6e1ba4c0d325e49e5d0f4ab7050c4832f3627",
+      "tensor_sha256": {
+        "alpha": "95e3c8e8cbddfbb8ee12ab6e8c3fe52f2919a6a96e491ede7619d497f310984b",
+        "beta": "b55df73a0266f452cf17056606d5488e570536c3545ccb8c474932bbda2c6fe5"
+      },
+      "shape": [
+        1,
+        1923,
+        1
+      ],
+      "dtype": "torch.float32",
+      "bytes": 16792,
+      "file": "swin.pt"
+    }
+  ],
+  "missing": [
+    "vgg_random.pt"
+  ],
+  "updated_at_utc": "2026-09-18T09:54:51.301517+00:00"
+}

@@ -1,0 +1,11 @@
+include basicsr/ops/dcn/src/*.cu basicsr/ops/dcn/src/*.cpp
+include basicsr/ops/fused_act/src/*.cu basicsr/ops/fused_act/src/*.cpp
+include basicsr/ops/upfirdn2d/src/*.cu basicsr/ops/upfirdn2d/src/*.cpp
+include basicsr/metrics/niqe_pris_params.npz
+include basicsr/clip/bpe_simple_vocab_16e6.txt.gz
+include VERSION
+include requirements.txt
+include README.md README_CN.md CITATION.cff LICENSE LICENSE.txt
+recursive-include custom_options *.yml
+recursive-include docs *.md
+recursive-include licenses *
